@@ -2,7 +2,6 @@ package com.example.demo.controller;
 
 import java.net.URI;
 import java.util.List;
-import java.util.Map;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
@@ -49,12 +48,5 @@ public class AdminApiController {
     public ResponseEntity<?> delete(@PathVariable Long id) {
         memberService.deleteMember(id);
         return ResponseEntity.noContent().build();
-    }
-
-    // [7주차 연습문제] 공통 오류 처리
-    @ExceptionHandler(IllegalArgumentException.class)
-    public ResponseEntity<?> handleError(IllegalArgumentException e) {
-        return ResponseEntity.badRequest()
-            .body(Map.of("error", e.getMessage()));
     }
 }
