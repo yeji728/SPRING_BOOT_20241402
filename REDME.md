@@ -15,8 +15,7 @@
 <br>
 
 ---
-<img src="/src/main/resources/static/images/5-1.png">
-<img src="/src/main/resources/static/images/5-2.png">
+<img src="/src/main/resources/static/images/page1.png">
 
 ## 3주차 포트폴리오 작성
 - 이번 주차는 부트스트랩 5 기반의 디자인 템플릿을 불러와 html과 css 쪽을 디벨롭 했다.
@@ -70,7 +69,7 @@
 
 ---
 
-<img src="/src/main/resources/static/images/s1.png">
+<img src="./src/main/resources/static/images/s1.png">
 
 ## 중간고사 및 중간 정리
 - 중간고사 준비를 하며 간단히 7주차까지 배웠던 내용을 정리하는 시간을 가졌다. 1학기에는 Quarkus를 사용하여 웹을 제작했지만 이번 학기에서는 SpringBoot를 사용하여 풀스택으로 웹을 개발하고 있다. 이번학기는 Thymeleaf라는 템플릿 엔진을 사용한다. 이전 학기와 다르게 특이한 점은 th:text=${data} 처럼 ${...} 변수 표현식을 이용한다. html에 적은 걸 @controller에서 매핑해주고 페이지를 구성해주는 model을 설정하여 html과 연결하여 보여준다. 또 포트폴리오 웹 제작을 기반으로 html을 수정하고,  href="..." 경로를 th:href="@{...}"란 문법을 사용해 수정했다. 
